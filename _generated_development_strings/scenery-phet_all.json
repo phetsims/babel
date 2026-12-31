@@ -2026,7 +2026,7 @@
       "value": "মুখ্য পৃষ্ঠা"
     },
     "key.l": {
-      "value": "লি:"
+      "value": "L"
     },
     "key.one": {
       "value": "1"
@@ -2176,10 +2176,10 @@
       "value": "Toggle checkboxes"
     },
     "keyboardHelpDialog.verbInLargerStepsPattern": {
-      "value": "{{verb}} in larger steps"
+      "value": "বৃহৎ ঢাপত {{verb}}"
     },
     "keyboardHelpDialog.verbInSmallerStepsPattern": {
-      "value": "{{verb}} in smaller steps"
+      "value": "সৰু ঢাপত {{verb}}"
     },
     "keyboardHelpDialog.verbSliderPattern": {
       "value": "{{verb}} {{slider}}"
@@ -2402,6 +2402,78 @@
     },
     "stopwatchValueUnitsPattern": {
       "value": "{{value}} {{units}}"
+    },
+    "keyboardHelpDialog.faucetControls.adjustFaucetFlow": {
+      "value": "নলীৰে বৈ অহা পানী মিলাই লওক"
+    },
+    "keyboardHelpDialog.faucetControls.adjustInLargerSteps": {
+      "value": "ডাঙৰ স্তৰত মিলাওক"
+    },
+    "keyboardHelpDialog.faucetControls.adjustInSmallerSteps": {
+      "value": "সৰু স্তৰত মিলাওক"
+    },
+    "keyboardHelpDialog.faucetControls.closeFaucet": {
+      "value": "নলীডাল বন্ধ কৰক"
+    },
+    "keyboardHelpDialog.faucetControls.faucetControls": {
+      "value": "নলীৰ নিয়ন্ত্ৰণ"
+    },
+    "keyboardHelpDialog.faucetControls.openFaucetBriefly": {
+      "value": "নলীডাল কমকৈ খোলক"
+    },
+    "keyboardHelpDialog.faucetControls.openFaucetFully": {
+      "value": "নলীডাল সম্পূৰ্ণকৈ খোলক"
+    },
+    "SoundToggleButton.name": {
+      "value": "টগল শব্দ"
+    },
+    "comboBoxDisplay.valueUnits": {
+      "value": "{{value}} {{units}}"
+    },
+    "cool": {
+      "value": "চেঁচা"
+    },
+    "heat": {
+      "value": "তাপ"
+    },
+    "ruler": {
+      "value": "মাপনী"
+    },
+    "rulerCapitalized": {
+      "value": "মাপনী"
+    },
+    "keyboardHelpDialog.spinner": {
+      "value": "স্পিনাৰ"
+    },
+    "keyboardHelpDialog.spinnerControls": {
+      "value": "স্পিনাৰ নিয়ন্ত্ৰণ"
+    },
+    "units.centimetersSquared.symbol": {
+      "value": "cm<sup>2</sup>"
+    },
+    "units.centimetersSquared.symbolPattern": {
+      "value": "{{value}} cm<sup>2</sup>"
+    },
+    "units.centimeters.symbol": {
+      "value": "cm"
+    },
+    "units.centimeters.symbolPattern": {
+      "value": "{{value}} cm"
+    },
+    "units.ohmCentimeters.symbol": {
+      "value": "Ω·cm"
+    },
+    "units.ohmCentimeters.symbolPattern": {
+      "value": "{{value}} Ω·cm"
+    },
+    "units.ohms.symbol": {
+      "value": "Ω"
+    },
+    "units.ohms.symbolPattern": {
+      "value": "{{value}} Ω"
+    },
+    "shortCircuit": {
+      "value": "শ্বৰ্ট চাৰ্কিট!"
     }
   },
   "ay": {
@@ -16562,23 +16634,11 @@
     "keyboardHelpDialog.minimum": {
       "value": "អប្បបរមា"
     },
-    "keyboardHelpDialog.or": {
-      "value": "ឬ"
-    },
-    "symbol.ohms": {
-      "value": "Ω"
-    },
-    "symbol.resistivity": {
-      "value": "ρ"
-    },
     "units.centimeters.symbol": {
       "value": "cm"
     },
     "units.ohmCentimeters.symbol": {
       "value": "Ω·cm"
-    },
-    "key.a": {
-      "value": "A"
     }
   },
   "kn": {
@@ -19659,7 +19719,7 @@
       "value": "End"
     },
     "key.enter": {
-      "value": "നൽകുക"
+      "value": "എന്റർ"
     },
     "key.esc": {
       "value": "Esc"
@@ -20158,6 +20218,123 @@
     },
     "units.voltsPerNanometer.symbolPattern": {
       "value": "{{value}} V/nm"
+    },
+    "units.amperes.symbol": {
+      "value": "A"
+    },
+    "units.amperes.symbolPattern": {
+      "value": "{{value}} A"
+    },
+    "units.electronVolt.symbol": {
+      "value": "eV"
+    },
+    "units.electronVolt.symbolPattern": {
+      "value": "{{value}} eV"
+    },
+    "units.joules.symbol": {
+      "value": "J"
+    },
+    "units.joules.symbolPattern": {
+      "value": "{{value}} J"
+    },
+    "units.microamperes.symbol": {
+      "value": "μA"
+    },
+    "units.microamperes.symbolPattern": {
+      "value": "{{value}} μA"
+    },
+    "units.photonsPerSecond.symbol": {
+      "value": "photons/s"
+    },
+    "units.photonsPerSecond.symbolPattern": {
+      "value": "{{value}} photons/s"
+    },
+    "units.volts.symbol": {
+      "value": "V"
+    },
+    "units.volts.symbolPattern": {
+      "value": "{{value}} V"
+    },
+    "units.kilograms.symbol": {
+      "value": "kg"
+    },
+    "units.kilograms.symbolPattern": {
+      "value": "{{value}} kg"
+    },
+    "units.kilometersPerSecond.symbol": {
+      "value": "km/s"
+    },
+    "units.kilometersPerSecond.symbolPattern": {
+      "value": "{{value}} km/s"
+    },
+    "units.metersPerSecond.symbol": {
+      "value": "m/s"
+    },
+    "units.metersPerSecond.symbolPattern": {
+      "value": "{{value}} m/s"
+    },
+    "units.micrometers.symbol": {
+      "value": "μm"
+    },
+    "units.micrometers.symbolPattern": {
+      "value": "{{value}} μm"
+    },
+    "units.microseconds.symbol": {
+      "value": "μs"
+    },
+    "units.microseconds.symbolPattern": {
+      "value": "{{value}} μs"
+    },
+    "units.nanoseconds.symbol": {
+      "value": "ns"
+    },
+    "units.nanoseconds.symbolPattern": {
+      "value": "{{value}} ns"
+    },
+    "units.picometers.symbol": {
+      "value": "pm"
+    },
+    "units.picometers.symbolPattern": {
+      "value": "{{value}} pm"
+    },
+    "units.picoseconds.symbol": {
+      "value": "ps"
+    },
+    "units.picoseconds.symbolPattern": {
+      "value": "{{value}} ps"
+    },
+    "eight": {
+      "value": "എട്ട്"
+    },
+    "five": {
+      "value": "അഞ്ച്"
+    },
+    "four": {
+      "value": "നാല്"
+    },
+    "nine": {
+      "value": "ഒമ്പത്"
+    },
+    "one": {
+      "value": "ഒന്ന്"
+    },
+    "seven": {
+      "value": "ഏഴ്"
+    },
+    "six": {
+      "value": "ആറ്"
+    },
+    "ten": {
+      "value": "പത്ത്"
+    },
+    "three": {
+      "value": "മൂന്ന്"
+    },
+    "two": {
+      "value": "രണ്ട്"
+    },
+    "zero": {
+      "value": "പൂജ്യം"
     }
   },
   "mn": {
@@ -20533,7 +20710,7 @@
       "value": "पुन्हा सुरु करा"
     },
     "key.shift": {
-      "value": "बदला"
+      "value": "शिफ्ट"
     },
     "webglWarning.contextLossFailure": {
       "value": "ग्राफीक त्रूटी उत्पन"
@@ -20563,10 +20740,10 @@
       "value": "सरकपट्टी जुळवून घ्या"
     },
     "keyboardHelpDialog.jumpToMaximum": {
-      "value": "कमाल ला थेट"
+      "value": "कमाल किमतीला ला थेट जा"
     },
     "keyboardHelpDialog.jumpToMinimum": {
-      "value": "किमान ला थेट"
+      "value": "किमान ला थेट जा"
     },
     "keyboardHelpDialog.moveToNextItem": {
       "value": "पुढ्च्या गोष्टीवर जा"
@@ -20771,6 +20948,117 @@
     },
     "ResetAllButton.name": {
       "value": "मूळ स्थितीत आणा"
+    },
+    "key.b": {
+      "value": "B"
+    },
+    "key.backspace": {
+      "value": "बॅंकस्पेस"
+    },
+    "key.delete": {
+      "value": "डिलीट"
+    },
+    "key.e": {
+      "value": "E"
+    },
+    "key.eight": {
+      "value": "8"
+    },
+    "key.f": {
+      "value": "F"
+    },
+    "key.five": {
+      "value": "5"
+    },
+    "key.four": {
+      "value": "4"
+    },
+    "key.g": {
+      "value": "G"
+    },
+    "key.h": {
+      "value": "H"
+    },
+    "key.i": {
+      "value": "I"
+    },
+    "key.j": {
+      "value": "J"
+    },
+    "key.m": {
+      "value": "M"
+    },
+    "key.n": {
+      "value": "N"
+    },
+    "key.nine": {
+      "value": "9"
+    },
+    "key.o": {
+      "value": "O"
+    },
+    "key.p": {
+      "value": "P"
+    },
+    "key.q": {
+      "value": "Q"
+    },
+    "key.return": {
+      "value": "Return"
+    },
+    "key.seven": {
+      "value": "7"
+    },
+    "key.six": {
+      "value": "6"
+    },
+    "key.t": {
+      "value": "T"
+    },
+    "key.u": {
+      "value": "U"
+    },
+    "key.v": {
+      "value": "V"
+    },
+    "key.x": {
+      "value": "X"
+    },
+    "key.y": {
+      "value": "Y"
+    },
+    "key.z": {
+      "value": "Z"
+    },
+    "keyboardHelpDialog.spinner": {
+      "value": "स्पिनर"
+    },
+    "keyboardHelpDialog.spinnerControls": {
+      "value": "स्पिनर नियंत्रक"
+    },
+    "scientificNotation": {
+      "value": "{{value}} × {{base}}<sup>{{exponent}}</sup>"
+    },
+    "units.percent.symbol": {
+      "value": "%"
+    },
+    "units.percent.symbolPattern": {
+      "value": "{{value}}%"
+    },
+    "units.seconds.symbol": {
+      "value": "से."
+    },
+    "units.seconds.symbolPattern": {
+      "value": "{{value}} s"
+    },
+    "units.years.symbol": {
+      "value": "वर्षे"
+    },
+    "units.years.symbolPattern": {
+      "value": "{{value}} वर्षे"
+    },
+    "key.zero": {
+      "value": "0"
     }
   },
   "ms": {
@@ -22987,6 +23275,99 @@
     },
     "units.radians.symbolPattern": {
       "value": "{{value}} radians"
+    },
+    "key.b": {
+      "value": "B"
+    },
+    "key.e": {
+      "value": "E"
+    },
+    "key.eight": {
+      "value": "8"
+    },
+    "key.f": {
+      "value": "F"
+    },
+    "key.five": {
+      "value": "5"
+    },
+    "key.four": {
+      "value": "4"
+    },
+    "key.g": {
+      "value": "G"
+    },
+    "key.h": {
+      "value": "H"
+    },
+    "key.i": {
+      "value": "I"
+    },
+    "key.j": {
+      "value": "J"
+    },
+    "key.m": {
+      "value": "M"
+    },
+    "key.n": {
+      "value": "N"
+    },
+    "key.nine": {
+      "value": "9"
+    },
+    "key.o": {
+      "value": "O"
+    },
+    "key.p": {
+      "value": "P"
+    },
+    "key.q": {
+      "value": "Q"
+    },
+    "key.seven": {
+      "value": "7"
+    },
+    "key.six": {
+      "value": "6"
+    },
+    "key.t": {
+      "value": "T"
+    },
+    "key.u": {
+      "value": "U"
+    },
+    "key.v": {
+      "value": "V"
+    },
+    "key.x": {
+      "value": "X"
+    },
+    "key.y": {
+      "value": "Y"
+    },
+    "key.z": {
+      "value": "Z"
+    },
+    "key.zero": {
+      "value": "0"
+    },
+    "units.percent.symbol": {
+      "value": "%"
+    },
+    "units.percent.symbolPattern": {
+      "value": "{{value}}%"
+    },
+    "units.seconds.symbol": {
+      "value": "s"
+    },
+    "units.seconds.symbolPattern": {
+      "value": "{{value}} s"
+    },
+    "units.years.symbol": {
+      "value": "waggoota"
+    },
+    "units.years.symbolPattern": {
+      "value": "{{value}} waggoota"
     }
   },
   "or": {
@@ -29812,7 +30193,7 @@
       "value": "End"
     },
     "key.enter": {
-      "value": "Enter"
+      "value": "உள்ளிடு"
     },
     "key.esc": {
       "value": "Esc"
@@ -29887,7 +30268,7 @@
       "value": "குறைந்தபட்ச அளவிற்குச் செல்லவும்"
     },
     "keyboardHelpDialog.move": {
-      "value": "நகர்த்தவும்"
+      "value": "நகர்த்து"
     },
     "keyboardHelpDialog.moveBetweenItemsInAGroup": {
       "value": "ஒரு குழுவிலுள்ள உறுப்புகளுக்கு இடையே நகர்வதற்கு"
@@ -30065,6 +30446,177 @@
     },
     "units.years.symbolPattern": {
       "value": "{{value}} years"
+    },
+    "units.amperes.symbol": {
+      "value": "A"
+    },
+    "units.amperes.symbolPattern": {
+      "value": "{{value}} A"
+    },
+    "units.electronVolt.symbol": {
+      "value": "eV"
+    },
+    "units.electronVolt.symbolPattern": {
+      "value": "{{value}} eV"
+    },
+    "units.joules.symbol": {
+      "value": "J"
+    },
+    "units.joules.symbolPattern": {
+      "value": "{{value}} J"
+    },
+    "units.microamperes.symbol": {
+      "value": "μA"
+    },
+    "units.microamperes.symbolPattern": {
+      "value": "{{value}} μA"
+    },
+    "units.nanometers.symbol": {
+      "value": "nm"
+    },
+    "units.nanometers.symbolPattern": {
+      "value": "{{value}} nm"
+    },
+    "units.photonsPerSecond.symbol": {
+      "value": "ஃபோட்டான்கள்/விநாடி"
+    },
+    "units.photonsPerSecond.symbolPattern": {
+      "value": "{{value}} ஃபோட்டான்கள்/விநாடி"
+    },
+    "units.volts.symbol": {
+      "value": "V"
+    },
+    "units.volts.symbolPattern": {
+      "value": "{{value}} V"
+    },
+    "wavelength": {
+      "value": "அலைநீளம்"
+    },
+    "wavelengthNMValuePattern": {
+      "value": "{0} nm"
+    },
+    "keyboardHelpDialog.numberField.adjustDisplayedNumber": {
+      "value": "காட்டப்படும் எண்ணைச் சரிசெய்"
+    },
+    "keyboardHelpDialog.numberField.editableNumberField": {
+      "value": "திருத்தக்கூடிய எண் புலம்"
+    },
+    "keyboardHelpDialog.numberField.enterNumberDirectly": {
+      "value": "எண்ணை நேரடியாக உள்ளிடவும்"
+    },
+    "keyboardHelpDialog.numberField.jumpToStartOrEndOfNumber": {
+      "value": "எண்ணின் தொடக்கத்திற்கு அல்லது முடிவுக்குச் செல்"
+    },
+    "numberField.rangePattern": {
+      "value": "{{min}}–{{max}}"
+    },
+    "units.electronMasses.symbol": {
+      "value": "m<sub>e</sub>"
+    },
+    "units.electronMasses.symbolPattern": {
+      "value": "{{value}}<sub>e</sub>}} me"
+    },
+    "units.electronVolts.symbol": {
+      "value": "eV"
+    },
+    "units.electronVolts.symbolPattern": {
+      "value": "{{value}} eV"
+    },
+    "units.femtoseconds.symbol": {
+      "value": "fs"
+    },
+    "units.femtoseconds.symbolPattern": {
+      "value": "{{value}} fs"
+    },
+    "units.inverseFemtoseconds.symbol": {
+      "value": "fs<sup>-1</sup>"
+    },
+    "units.inverseFemtoseconds.symbolPattern": {
+      "value": "{{value}} fs<sup>-1</sup>"
+    },
+    "units.inverseNanometers.symbol": {
+      "value": "nm<sup>-1</sup>"
+    },
+    "units.inverseNanometers.symbolPattern": {
+      "value": "{{value}} nm<sup>-1</sup>"
+    },
+    "units.inverseSquareRootNanometers.symbol": {
+      "value": "nm<sup>-1/2</sup>"
+    },
+    "units.inverseSquareRootNanometers.symbolPattern": {
+      "value": "{{value}} nm<sup>-1/2</sup>"
+    },
+    "units.voltsPerNanometer.symbol": {
+      "value": "V/nm"
+    },
+    "units.voltsPerNanometer.symbolPattern": {
+      "value": "{{value}} V/nm"
+    },
+    "units.kilograms.symbol": {
+      "value": "kg"
+    },
+    "units.kilograms.symbolPattern": {
+      "value": "{{value}} kg"
+    },
+    "units.kilometersPerSecond.symbol": {
+      "value": "km/s"
+    },
+    "units.kilometersPerSecond.symbolPattern": {
+      "value": "{{value}} km/s"
+    },
+    "units.metersPerSecond.symbol": {
+      "value": "m/s"
+    },
+    "units.metersPerSecond.symbolPattern": {
+      "value": "{{value}} m/s"
+    },
+    "units.meters.symbol": {
+      "value": "m"
+    },
+    "units.meters.symbolPattern": {
+      "value": "{{value}} m"
+    },
+    "units.micrometers.symbol": {
+      "value": "μm"
+    },
+    "units.micrometers.symbolPattern": {
+      "value": "{{value}} μm"
+    },
+    "units.microseconds.symbol": {
+      "value": "μs"
+    },
+    "units.microseconds.symbolPattern": {
+      "value": "{{value}} μs"
+    },
+    "units.millimeters.symbol": {
+      "value": "mm"
+    },
+    "units.millimeters.symbolPattern": {
+      "value": "{{value}} mm"
+    },
+    "units.milliseconds.symbol": {
+      "value": "ms"
+    },
+    "units.milliseconds.symbolPattern": {
+      "value": "{{value}} ms"
+    },
+    "units.nanoseconds.symbol": {
+      "value": "ns"
+    },
+    "units.nanoseconds.symbolPattern": {
+      "value": "{{value}} ns"
+    },
+    "units.picometers.symbol": {
+      "value": "pm"
+    },
+    "units.picometers.symbolPattern": {
+      "value": "{{value}} pm"
+    },
+    "units.picoseconds.symbol": {
+      "value": "ps"
+    },
+    "units.picoseconds.symbolPattern": {
+      "value": "{{value}} ps"
     }
   },
   "te": {

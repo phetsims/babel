@@ -6913,6 +6913,272 @@
       "value": "Wakati no’ kukyukakyuka"
     }
   },
+  "ml": {
+    "center-and-variability.title": {
+      "value": "കേന്ദ്രവും വ്യതിയാനവും"
+    },
+    "screen.meanAndMedian": {
+      "value": "ശരാശരിയും മധ്യമവും"
+    },
+    "screen.median": {
+      "value": "മധ്യമം"
+    },
+    "screen.variability": {
+      "value": "വ്യതിയാനം"
+    },
+    "dataValuesInMeters": {
+      "value": "ഡാറ്റാ മൂല്യങ്ങൾ (മീറ്ററിൽ):"
+    },
+    "distanceInMetersAccordionBoxTitle": {
+      "value": "കിക്ക് ദൂരം (മീറ്റർ)"
+    },
+    "distanceInMetersChartLabel": {
+      "value": "ദൂരം (മീറ്ററിൽ)"
+    },
+    "dotPlot": {
+      "value": "ഡോട്ട് പ്ലോട്ട്"
+    },
+    "interquartileRangeIQR": {
+      "value": "ഇന്റർക്വാർട്ടൈൽ റേഞ്ച് (IQR)"
+    },
+    "intervalTool": {
+      "value": "ഇന്റർവൽ ടൂൾ"
+    },
+    "iqr": {
+      "value": "IQR"
+    },
+    "iqrDescription": {
+      "value": "ഇന്റർക്വാർട്ടൈൽ റേഞ്ച് (IQR) എന്നത് ഡാറ്റയുടെ മധ്യഭാഗത്തുള്ള 50% ആണ്."
+    },
+    "iqrEqualsIQRUnitsPattern": {
+      "value": "IQR = {{iqr}} {{units}}"
+    },
+    "iqrEqualsQ3MinusQ3Pattern": {
+      "value": "IQR = {{q3}} − {{q1}}"
+    },
+    "iqrEqualsUnknown": {
+      "value": "IQR = ?"
+    },
+    "iqrEqualsValueMPattern": {
+      "value": "IQR = {{value}} m"
+    },
+    "keyboardHelpDialog.endOfNumberLine": {
+      "value": "സംഖ്യാരേഖയുടെ അവസാനം"
+    },
+    "keyboardHelpDialog.grabOrReleaseBall": {
+      "value": "പന്ത്"
+    },
+    "keyboardHelpDialog.jumpBallToTickMark": {
+      "value": "പന്ത് ടിക്ക് മാർക്കിലേക്ക് ചാടിക്കുക"
+    },
+    "keyboardHelpDialog.jumpToEndOfNumberLine": {
+      "value": "സംഖ്യാരേഖയുടെ അവസാനത്തിലേക്ക് ചാടിക്കുക"
+    },
+    "keyboardHelpDialog.jumpToStartOfNumberLine": {
+      "value": "സംഖ്യാരേഖയുടെ തുടക്കത്തിലേക്ക് ചാടിക്കുക"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.moveInLargerSteps": {
+      "value": "വലിയ ഘട്ടങ്ങളായി നീക്കുക"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictMeanInSmallerSteps": {
+      "value": "പ്രവചിച്ച ശരാശരി ചെറിയ ഘട്ടങ്ങളായി നീക്കുക"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictMeanOrMedian": {
+      "value": "പ്രവചിച്ച ശരാശരി അല്ലെങ്കിൽ മധ്യമം നീക്കുക"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictionPointer": {
+      "value": "പ്രവചന പോയിന്റർ നീക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.grabOrReleaseBallOrCard": {
+      "value": "പന്ത് അല്ലെങ്കിൽ കാർഡ്"
+    },
+    "keyboardHelpDialog.medianScreen.jumpToEndOfCardsOrNumberLine": {
+      "value": "കാർഡുകളുടെയോ സംഖ്യാരേഖയുടെയോ അവസാനത്തിലേക്ക് ചാടിക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.jumpToStartOfCardsOrNumberLine": {
+      "value": "കാർഡുകളുടെയോ സംഖ്യാരേഖയുടെയോ തുടക്കത്തിലേക്ക് ചാടിക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.moveGrabbedBallOrCard": {
+      "value": "പിടിച്ചെടുത്ത പന്ത് അല്ലെങ്കിൽ കാർഡ് നീക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.moveGrabbedBallOrCardTitle": {
+      "value": "പിടിച്ചെടുത്ത പന്ത് അല്ലെങ്കിൽ കാർഡ് നീക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.movePredictMedian": {
+      "value": "പ്രവചിച്ച മധ്യമം നീക്കുക"
+    },
+    "keyboardHelpDialog.medianScreen.predictMedian": {
+      "value": "മധ്യമം പ്രവചിക്കുക"
+    },
+    "keyboardHelpDialog.move": {
+      "value": "നീക്കുക"
+    },
+    "keyboardHelpDialog.moveGrabbedBall": {
+      "value": "പിടിച്ചെടുത്ത പന്ത് നീക്കുക"
+    },
+    "keyboardHelpDialog.moveGrabbedBallTitle": {
+      "value": "പിടിച്ചെടുത്ത പന്ത് നീക്കുക"
+    },
+    "keyboardHelpDialog.moveInLargerSteps": {
+      "value": "വലിയ ഘട്ടങ്ങളായി നീക്കുക"
+    },
+    "keyboardHelpDialog.startOfNumberLine": {
+      "value": "സംഖ്യാരേഖയുടെ തുടക്കം"
+    },
+    "keyboardHelpDialog.variabilityScreen.movePointerIntervalHandleOrIntervalBlock": {
+      "value": "പോയിന്റർ, ഇന്റർവൽ ഹാൻഡിലുകൾ അല്ലെങ്കിൽ ഇന്റർവൽ ബ്ലോക്ക് നീക്കുക"
+    },
+    "keyboardHelpDialog.variabilityScreen.object": {
+      "value": "വസ്തു"
+    },
+    "kickValuePattern": {
+      "value": "കിക്ക് {{value}}"
+    },
+    "linePlot": {
+      "value": "ലൈൻ പ്ലോട്ട്"
+    },
+    "mad": {
+      "value": "MAD"
+    },
+    "madDescription": {
+      "value": "മീൻ അബ്സൊല്യൂട്ട് ഡീവിയേഷൻ (MAD) എന്നത് ഓരോ ഡാറ്റാ പോയിന്റിൽ നിന്നും ശരാശരിയിലേക്കുള്ള ശരാശരി ദൂരമാണ്."
+    },
+    "madEquals": {
+      "value": "MAD ="
+    },
+    "madEqualsMADMetersPattern": {
+      "value": "MAD = {{mad}} meters"
+    },
+    "madEqualsUnknown": {
+      "value": "MAD = ?"
+    },
+    "madEqualsValueMPattern": {
+      "value": "MAD = {{value}} m"
+    },
+    "max": {
+      "value": "പരമാവധി"
+    },
+    "maxKicks": {
+      "value": "പരമാവധി കിക്കുകൾ"
+    },
+    "maxKicksDescription": {
+      "value": "എല്ലാ സ്ക്രീനുകളിലും അനുവദനീയമായ പരമാവധി കിക്കുകളുടെ എണ്ണം നിർണ്ണയിക്കുന്നു. മധ്യമം സ്ക്രീനിൽ അനുവദനീയമായ പരമാവധി കിക്കുകൾ 15 ആണ്."
+    },
+    "mean": {
+      "value": "ശരാശരി"
+    },
+    "meanAbsoluteDeviationMAD": {
+      "value": "മീൻ അബ്സൊല്യൂട്ട് ഡീവിയേഷൻ (MAD)"
+    },
+    "meanAndMedianQuestion": {
+      "value": "ഓരോ കിക്കും ശരാശരിയെയും മധ്യമത്തെയും എങ്ങനെയാണ് സ്വാധീനിക്കുന്നത്?"
+    },
+    "meanDescription": {
+      "value": "ഏതൊരു ഡാറ്റാ സെറ്റിലെയും എല്ലാ മൂല്യങ്ങളുടെയും ശരാശരിയാണ് ശരാശരി."
+    },
+    "meanEquals": {
+      "value": "Mean ="
+    },
+    "meanEqualsUnknown": {
+      "value": "Mean = ?"
+    },
+    "meanEqualsValueMPattern": {
+      "value": "Mean = {{value}} m"
+    },
+    "meanEqualsValueMetersPattern": {
+      "value": "Mean = {{value}} meters"
+    },
+    "median": {
+      "value": "മധ്യമം"
+    },
+    "medianDescription": {
+      "value": "ക്രമീകരിച്ച ഡാറ്റാ സെറ്റിനെ പകുതിയായി വിഭജിക്കുന്ന സംഖ്യയാണ് മധ്യമം."
+    },
+    "medianEqualsUnknown": {
+      "value": "Median = ?"
+    },
+    "medianEqualsValueMPattern": {
+      "value": "Median = {{value}} m"
+    },
+    "medianEqualsValuePattern": {
+      "value": "Median = {{value}}"
+    },
+    "medianEqualsValueUnitsPattern": {
+      "value": "Median = {{value}} {{units}}"
+    },
+    "medianQuestion": {
+      "value": "സാധാരണ കിക്ക് ദൂരം എത്രയാണ്?"
+    },
+    "meter": {
+      "value": "മീറ്റർ"
+    },
+    "meters": {
+      "value": "മീറ്ററുകൾ"
+    },
+    "min": {
+      "value": "കുറഞ്ഞത്"
+    },
+    "needAtLeastFiveKicks": {
+      "value": "കുറഞ്ഞത് അഞ്ച് കിക്കുകളെങ്കിലും ആവശ്യമാണ്"
+    },
+    "outliers": {
+      "value": "ഔട്ട്‌ലയറുകൾ"
+    },
+    "outliersDescription": {
+      "value": "വിസ്കറിൽ ഉൾപ്പെടുത്തുന്നതിന് പകരം ബോക്സ്‌പ്ലോട്ടിൽ അടയാളങ്ങളായി ഔട്ട്‌ലയറുകൾ കാണിക്കുന്നു."
+    },
+    "plotType": {
+      "value": "പ്ലോട്ട് തരം"
+    },
+    "pointer": {
+      "value": "പോയിന്റർ"
+    },
+    "predictMean": {
+      "value": "ശരാശരി പ്രവചിക്കുക"
+    },
+    "predictMedian": {
+      "value": "മധ്യമം പ്രവചിക്കുക"
+    },
+    "q1": {
+      "value": "Q1"
+    },
+    "q3": {
+      "value": "Q3"
+    },
+    "range": {
+      "value": "റേഞ്ച്"
+    },
+    "rangeDescription": {
+      "value": "ഏറ്റവും കുറഞ്ഞതും കൂടിയതുമായ ഡാറ്റാ പോയിന്റുകൾ തമ്മിലുള്ള ദൂരമാണ് റേഞ്ച്."
+    },
+    "rangeEqualsMaxMinusMinPattern": {
+      "value": "Range = {{max}} − {{min}}"
+    },
+    "rangeEqualsRangeUnitsPattern": {
+      "value": "Range = {{range}} {{units}}"
+    },
+    "rangeEqualsUnknown": {
+      "value": "Range = ?"
+    },
+    "rangeEqualsValueMPattern": {
+      "value": "Range = {{value}} m"
+    },
+    "sortData": {
+      "value": "ഡാറ്റ ക്രമീകരിക്കുക"
+    },
+    "valueKicksPattern": {
+      "value": "{{value}} കിക്കുകൾ"
+    },
+    "valueUnknown": {
+      "value": "?"
+    },
+    "variabilityQuestion": {
+      "value": "കിക്ക് ദൂരങ്ങൾ എത്രത്തോളം വ്യാപിച്ചിരിക്കുന്നു?"
+    },
+    "youSortedTheData": {
+      "value": "നിങ്ങൾ ഡാറ്റ ക്രമീകരിച്ചു!"
+    }
+  },
   "mn": {
     "screen.median": {
       "value": "Дундаж"
@@ -9147,6 +9413,272 @@
     },
     "center-and-variability.title": {
       "value": "Kitovu na Ugeukaji"
+    }
+  },
+  "ta": {
+    "center-and-variability.title": {
+      "value": "மையம் மற்றும் மாறுபாடு"
+    },
+    "screen.meanAndMedian": {
+      "value": "சராசரி மற்றும் இடைநிலை"
+    },
+    "screen.median": {
+      "value": "இடைநிலை"
+    },
+    "screen.variability": {
+      "value": "மாறுபாடு"
+    },
+    "dataValuesInMeters": {
+      "value": "தரவு மதிப்புகள் (மீட்டர்களில்):"
+    },
+    "distanceInMetersAccordionBoxTitle": {
+      "value": "உதைத் தொலைவு (மீட்டர்கள்)"
+    },
+    "distanceInMetersChartLabel": {
+      "value": "தொலைவு (மீட்டர்களில்)"
+    },
+    "dotPlot": {
+      "value": "புள்ளி வரைபடம்"
+    },
+    "interquartileRangeIQR": {
+      "value": "கால்மானங்களுக்கு இடையிலான வீச்சு (IQR)"
+    },
+    "intervalTool": {
+      "value": "இடைவெளிக் கருவி"
+    },
+    "iqr": {
+      "value": "IQR"
+    },
+    "iqrDescription": {
+      "value": "<strong>கால்மானங்களுக்கு இடையிலான வீச்சு (IQR) </strong>என்பது தரவின் நடுவில் உள்ள 50% பகுதியாகும்."
+    },
+    "iqrEqualsIQRUnitsPattern": {
+      "value": "IQR = {{iqr}} {{units}}"
+    },
+    "iqrEqualsQ3MinusQ3Pattern": {
+      "value": "IQR = {{q3}} − {{q1}}"
+    },
+    "iqrEqualsUnknown": {
+      "value": "IQR = ?"
+    },
+    "iqrEqualsValueMPattern": {
+      "value": "IQR = {{value}} m"
+    },
+    "keyboardHelpDialog.endOfNumberLine": {
+      "value": "எண் கோட்டின் முடிவு"
+    },
+    "keyboardHelpDialog.grabOrReleaseBall": {
+      "value": "பந்து"
+    },
+    "keyboardHelpDialog.jumpBallToTickMark": {
+      "value": "பந்தை அளவுக் குறிக்குத் தாவச் செய்"
+    },
+    "keyboardHelpDialog.jumpToEndOfNumberLine": {
+      "value": "எண் கோட்டின் முடிவுக்குச் செல்"
+    },
+    "keyboardHelpDialog.jumpToStartOfNumberLine": {
+      "value": "எண் கோட்டின் தொடக்கத்திற்குச் செல்"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.moveInLargerSteps": {
+      "value": "பெரிய அடிகளில் நகர்த்து"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictMeanInSmallerSteps": {
+      "value": "கணிப்புச் சராசரியைச் சிறிய அடிகளில் நகர்த்து"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictMeanOrMedian": {
+      "value": "கணிப்புச் சராசரி அல்லது இடைநிலையை நகர்த்து"
+    },
+    "keyboardHelpDialog.meanAndMedianScreen.movePredictionPointer": {
+      "value": "கணிப்புச் சுட்டியை நகர்த்து"
+    },
+    "keyboardHelpDialog.medianScreen.grabOrReleaseBallOrCard": {
+      "value": "பந்து அல்லது அட்டை"
+    },
+    "keyboardHelpDialog.medianScreen.jumpToEndOfCardsOrNumberLine": {
+      "value": "அட்டைகள் அல்லது எண் கோட்டின் முடிவுக்குச் செல்"
+    },
+    "keyboardHelpDialog.medianScreen.jumpToStartOfCardsOrNumberLine": {
+      "value": "அட்டைகள் அல்லது எண் கோட்டின் தொடக்கத்திற்குச் செல்"
+    },
+    "keyboardHelpDialog.medianScreen.moveGrabbedBallOrCard": {
+      "value": "பிடிக்கப்பட்ட பந்து அல்லது அட்டையை நகர்த்து"
+    },
+    "keyboardHelpDialog.medianScreen.moveGrabbedBallOrCardTitle": {
+      "value": "பிடிக்கப்பட்ட பந்து அல்லது அட்டையை நகர்த்து"
+    },
+    "keyboardHelpDialog.medianScreen.movePredictMedian": {
+      "value": "கணிப்பு இடைநிலையை நகர்த்து"
+    },
+    "keyboardHelpDialog.medianScreen.predictMedian": {
+      "value": "கணிப்பு இடைநிலை"
+    },
+    "keyboardHelpDialog.move": {
+      "value": "நகர்த்து"
+    },
+    "keyboardHelpDialog.moveGrabbedBall": {
+      "value": "பிடிக்கப்பட்ட பந்தை நகர்த்து"
+    },
+    "keyboardHelpDialog.moveGrabbedBallTitle": {
+      "value": "பிடிக்கப்பட்ட பந்தை நகர்த்து"
+    },
+    "keyboardHelpDialog.moveInLargerSteps": {
+      "value": "பெரிய அடிகளில் நகர்த்து"
+    },
+    "keyboardHelpDialog.startOfNumberLine": {
+      "value": "எண் கோட்டின் தொடக்கம்"
+    },
+    "keyboardHelpDialog.variabilityScreen.movePointerIntervalHandleOrIntervalBlock": {
+      "value": "சுட்டி, இடைவெளிக் கைப்பிடிகள் அல்லது இடைவெளிக் கட்டத்தை நகர்த்து"
+    },
+    "keyboardHelpDialog.variabilityScreen.object": {
+      "value": "பொருள்"
+    },
+    "kickValuePattern": {
+      "value": "உதை {{value}}"
+    },
+    "linePlot": {
+      "value": "கோட்டு வரைபடம்"
+    },
+    "mad": {
+      "value": "MAD"
+    },
+    "madDescription": {
+      "value": "<strong>சராசரி தனி விலக்கம் (MAD)</strong>  என்பது ஒவ்வொரு தரவுப் புள்ளியிலிருந்து சராசரிக்கு உள்ள சராசரித் தொலைவாகும்."
+    },
+    "madEquals": {
+      "value": "MAD ="
+    },
+    "madEqualsMADMetersPattern": {
+      "value": "MAD = {{mad}} மீட்டர்கள்"
+    },
+    "madEqualsUnknown": {
+      "value": "MAD = ?"
+    },
+    "madEqualsValueMPattern": {
+      "value": "MAD = {{value}} m"
+    },
+    "max": {
+      "value": "அதிகபட்சம்"
+    },
+    "maxKicks": {
+      "value": "அதிகபட்ச உதைகள்"
+    },
+    "maxKicksDescription": {
+      "value": "அனைத்துத் திரைகளிலும் அனுமதிக்கப்படும் அதிகபட்ச உதைகளின் எண்ணிக்கையைத் தீர்மானிக்கிறது. இடைநிலைத் திரையில் அதிகபட்ச உதைகளின் எண்ணிக்கை 15 ஆகும்."
+    },
+    "mean": {
+      "value": "சராசரி"
+    },
+    "meanAbsoluteDeviationMAD": {
+      "value": "சராசரி தனி விலக்கம் (MAD)"
+    },
+    "meanAndMedianQuestion": {
+      "value": "ஒவ்வொரு உதையும் சராசரி மற்றும் இடைநிலையை எவ்வாறு பாதிக்கிறது?"
+    },
+    "meanDescription": {
+      "value": "<strong>சராசரி </strong> என்பது எந்தவொரு தரவுத் தொகுப்பிலும் உள்ள அனைத்து மதிப்புகளின் சராசரியாகும்."
+    },
+    "meanEquals": {
+      "value": "சராசரி ="
+    },
+    "meanEqualsUnknown": {
+      "value": "சராசரி = ?"
+    },
+    "meanEqualsValueMPattern": {
+      "value": "சராசரி = {{value}} m"
+    },
+    "meanEqualsValueMetersPattern": {
+      "value": "சராசரி = {{value}} மீட்டர்கள்"
+    },
+    "median": {
+      "value": "இடைநிலை"
+    },
+    "medianDescription": {
+      "value": "<strong>இடைநிலை</strong> என்பது வரிசைப்படுத்தப்பட்ட தரவுத் தொகுப்பைச் சரிபாதியாகப் பிரிக்கும் எண்ணாகும்."
+    },
+    "medianEqualsUnknown": {
+      "value": "இடைநிலை = ?"
+    },
+    "medianEqualsValueMPattern": {
+      "value": "இடைநிலை = {{value}} m"
+    },
+    "medianEqualsValuePattern": {
+      "value": "இடைநிலை = {{value}}"
+    },
+    "medianEqualsValueUnitsPattern": {
+      "value": "இடைநிலை = {{value}} {{units}}"
+    },
+    "medianQuestion": {
+      "value": "வழக்கமான உதைத் தொலைவு என்ன?"
+    },
+    "meter": {
+      "value": "மீட்டர்"
+    },
+    "meters": {
+      "value": "மீட்டர்கள்"
+    },
+    "min": {
+      "value": "குறைந்தபட்சம்"
+    },
+    "needAtLeastFiveKicks": {
+      "value": "குறைந்தது ஐந்து உதைகள் தேவை"
+    },
+    "outliers": {
+      "value": "விளிம்பு மதிப்புகள்"
+    },
+    "outliersDescription": {
+      "value": "பெட்டி வரைபடத்தில் விளிம்பு மதிப்புகளை விஸ்கரில் சேர்க்காமல் குறிகளாகக் காட்டுகிறது."
+    },
+    "plotType": {
+      "value": "வரைபட வகை"
+    },
+    "pointer": {
+      "value": "சுட்டி"
+    },
+    "predictMean": {
+      "value": "சராசரியைக் கணி"
+    },
+    "predictMedian": {
+      "value": "இடைநிலையைக் கணி"
+    },
+    "q1": {
+      "value": "Q1"
+    },
+    "q3": {
+      "value": "Q3"
+    },
+    "range": {
+      "value": "வீச்சு"
+    },
+    "rangeDescription": {
+      "value": "<strong>வீச்சு </strong>என்பது குறைந்தபட்ச மற்றும் அதிகபட்ச தரவுப் புள்ளிகளுக்கு இடையிலான தொலைவாகும்."
+    },
+    "rangeEqualsMaxMinusMinPattern": {
+      "value": "வீச்சு = {{max}} − {{min}}"
+    },
+    "rangeEqualsRangeUnitsPattern": {
+      "value": "வீச்சு = {{range}} {{units}}"
+    },
+    "rangeEqualsUnknown": {
+      "value": "வீச்சு = ?"
+    },
+    "rangeEqualsValueMPattern": {
+      "value": "வீச்சு = {{value}} m"
+    },
+    "sortData": {
+      "value": "தரவை வரிசைப்படுத்து"
+    },
+    "valueKicksPattern": {
+      "value": "{{value}} உதைகள்"
+    },
+    "valueUnknown": {
+      "value": "?"
+    },
+    "variabilityQuestion": {
+      "value": "உதைத் தொலைவுகள் எவ்வளவு பரவியுள்ளன?"
+    },
+    "youSortedTheData": {
+      "value": "தரவை வரிசைப்படுத்திவிட்டீர்கள்!"
     }
   },
   "te": {
